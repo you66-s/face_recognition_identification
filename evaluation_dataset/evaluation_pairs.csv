@@ -1,0 +1,361 @@
+personne 1,personne 2,target
+../processed_dataset/Anushka Sharma\Anushka Sharma_10.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_66.jpg,1
+../processed_dataset/Jessica Alba\Jessica Alba_0.jpg,../processed_dataset/Jessica Alba\Jessica Alba_100.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_43.jpg,../processed_dataset/Courtney Cox\Courtney Cox_67.jpg,0
+../processed_dataset/Natalie Portman\Natalie Portman_61.jpg,../processed_dataset/Natalie Portman\Natalie Portman_82.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_36.jpg,../processed_dataset/Natalie Portman\Natalie Portman_4.jpg,1
+../processed_dataset/Andy Samberg\Andy Samberg_16.jpg,../processed_dataset/Andy Samberg\Andy Samberg_38.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_57.jpg,../processed_dataset/Charlize Theron\Charlize Theron_68.jpg,0
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_21.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_43.jpg,1
+../processed_dataset/Priyanka Chopra\Priyanka Chopra_47.jpg,../processed_dataset/Priyanka Chopra\Priyanka Chopra_90.jpg,1
+../processed_dataset/Margot Robbie\Margot Robbie_49.jpg,../processed_dataset/Margot Robbie\Margot Robbie_69.jpg,1
+../processed_dataset/Kashyap\Kashyap_2.jpg,../processed_dataset/Charlize Theron\Charlize Theron_73.jpg,0
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_47.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_59.jpg,1
+../processed_dataset/Charlize Theron\Charlize Theron_35.jpg,../processed_dataset/Charlize Theron\Charlize Theron_72.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_48.jpg,../processed_dataset/Henry Cavill\Henry Cavill_65.jpg,0
+../processed_dataset/Anushka Sharma\Anushka Sharma_33.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_44.jpg,1
+../processed_dataset/Roger Federer\Roger Federer_22.jpg,../processed_dataset/Roger Federer\Roger Federer_26.jpg,1
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_14.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_25.jpg,1
+../processed_dataset/Priyanka Chopra\Priyanka Chopra_28.jpg,../processed_dataset/Priyanka Chopra\Priyanka Chopra_73.jpg,1
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_24.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_81.jpg,1
+../processed_dataset/Camila Cabello\Camila Cabello_37.jpg,../processed_dataset/Camila Cabello\Camila Cabello_66.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_15.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_20.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_18.jpg,../processed_dataset/Brad Pitt\Brad Pitt_75.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_42.jpg,../processed_dataset/Jessica Alba\Jessica Alba_100.jpg,0
+../processed_dataset/Marmik\Marmik_31.jpg,../processed_dataset/Marmik\Marmik_4.jpg,1
+../processed_dataset/Anushka Sharma\Anushka Sharma_19.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_26.jpg,1
+../processed_dataset/Charlize Theron\Charlize Theron_13.jpg,../processed_dataset/Charlize Theron\Charlize Theron_6.jpg,1
+../processed_dataset/Akshay Kumar\Akshay Kumar_21.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_26.jpg,1
+../processed_dataset/Alia Bhatt\Alia Bhatt_42.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_49.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_38.jpg,../processed_dataset/Tom Cruise\Tom Cruise_53.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_17.jpg,../processed_dataset/Henry Cavill\Henry Cavill_55.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_49.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_46.jpg,0
+../processed_dataset/Roger Federer\Roger Federer_28.jpg,../processed_dataset/Roger Federer\Roger Federer_37.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_27.jpg,../processed_dataset/Courtney Cox\Courtney Cox_65.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_19.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_46.jpg,1
+../processed_dataset/Camila Cabello\Camila Cabello_49.jpg,../processed_dataset/Camila Cabello\Camila Cabello_60.jpg,1
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_2.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_33.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_75.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_8.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_23.jpg,../processed_dataset/Marmik\Marmik_9.jpg,0
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_6.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_9.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_41.jpg,../processed_dataset/Virat Kohli\Virat Kohli_5.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_21.jpg,../processed_dataset/Marmik\Marmik_27.jpg,0
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_48.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_74.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_23.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_28.jpg,0
+../processed_dataset/Andy Samberg\Andy Samberg_26.jpg,../processed_dataset/Andy Samberg\Andy Samberg_49.jpg,1
+../processed_dataset/Margot Robbie\Margot Robbie_48.jpg,../processed_dataset/Margot Robbie\Margot Robbie_67.jpg,1
+../processed_dataset/Anushka Sharma\Anushka Sharma_25.jpg,../processed_dataset/Claire Holt\Claire Holt_31.jpg,0
+../processed_dataset/Brad Pitt\Brad Pitt_59.jpg,../processed_dataset/Brad Pitt\Brad Pitt_78.jpg,1
+../processed_dataset/Priyanka Chopra\Priyanka Chopra_9.jpg,../processed_dataset/Priyanka Chopra\Priyanka Chopra_93.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_40.jpg,../processed_dataset/Henry Cavill\Henry Cavill_42.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_45.jpg,../processed_dataset/Brad Pitt\Brad Pitt_76.jpg,1
+../processed_dataset/Alia Bhatt\Alia Bhatt_32.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_57.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_62.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_85.jpg,1
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_39.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_63.jpg,1
+../processed_dataset/Margot Robbie\Margot Robbie_23.jpg,../processed_dataset/Margot Robbie\Margot Robbie_61.jpg,1
+../processed_dataset/Zac Efron\Zac Efron_55.jpg,../processed_dataset/Zac Efron\Zac Efron_81.jpg,1
+../processed_dataset/Margot Robbie\Margot Robbie_34.jpg,../processed_dataset/Margot Robbie\Margot Robbie_9.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_30.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_63.jpg,1
+../processed_dataset/Priyanka Chopra\Priyanka Chopra_13.jpg,../processed_dataset/Priyanka Chopra\Priyanka Chopra_67.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_88.jpg,../processed_dataset/Roger Federer\Roger Federer_47.jpg,0
+../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_0.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_28.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_51.jpg,../processed_dataset/Tom Cruise\Tom Cruise_55.jpg,1
+../processed_dataset/Margot Robbie\Margot Robbie_24.jpg,../processed_dataset/Margot Robbie\Margot Robbie_36.jpg,1
+../processed_dataset/Camila Cabello\Camila Cabello_66.jpg,../processed_dataset/Camila Cabello\Camila Cabello_79.jpg,1
+../processed_dataset/Priyanka Chopra\Priyanka Chopra_65.jpg,../processed_dataset/Priyanka Chopra\Priyanka Chopra_75.jpg,1
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_13.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_48.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_27.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_57.jpg,1
+../processed_dataset/Charlize Theron\Charlize Theron_68.jpg,../processed_dataset/Charlize Theron\Charlize Theron_70.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_31.jpg,../processed_dataset/Virat Kohli\Virat Kohli_39.jpg,1
+../processed_dataset/Anushka Sharma\Anushka Sharma_2.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_42.jpg,1
+../processed_dataset/Billie Eilish\Billie Eilish_38.jpg,../processed_dataset/Billie Eilish\Billie Eilish_66.jpg,1
+../processed_dataset/Andy Samberg\Andy Samberg_65.jpg,../processed_dataset/Andy Samberg\Andy Samberg_91.jpg,1
+../processed_dataset/Zac Efron\Zac Efron_71.jpg,../processed_dataset/Zac Efron\Zac Efron_80.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_18.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_51.jpg,1
+../processed_dataset/Akshay Kumar\Akshay Kumar_20.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_47.jpg,1
+../processed_dataset/Camila Cabello\Camila Cabello_54.jpg,../processed_dataset/Camila Cabello\Camila Cabello_9.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_15.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_7.jpg,1
+../processed_dataset/Priyanka Chopra\Priyanka Chopra_12.jpg,../processed_dataset/Priyanka Chopra\Priyanka Chopra_9.jpg,1
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_1.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_38.jpg,1
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_10.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_14.jpg,1
+../processed_dataset/Claire Holt\Claire Holt_22.jpg,../processed_dataset/Claire Holt\Claire Holt_90.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_19.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_26.jpg,0
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_31.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_2.jpg,0
+../processed_dataset/Andy Samberg\Andy Samberg_1.jpg,../processed_dataset/Andy Samberg\Andy Samberg_83.jpg,1
+../processed_dataset/Zac Efron\Zac Efron_30.jpg,../processed_dataset/Margot Robbie\Margot Robbie_42.jpg,0
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_36.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_68.jpg,1
+../processed_dataset/Alia Bhatt\Alia Bhatt_2.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_60.jpg,1
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_57.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_66.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_28.jpg,../processed_dataset/Tom Cruise\Tom Cruise_36.jpg,1
+../processed_dataset/Billie Eilish\Billie Eilish_0.jpg,../processed_dataset/Billie Eilish\Billie Eilish_73.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_49.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_70.jpg,1
+../processed_dataset/Kashyap\Kashyap_23.jpg,../processed_dataset/Kashyap\Kashyap_5.jpg,1
+../processed_dataset/Kashyap\Kashyap_14.jpg,../processed_dataset/Kashyap\Kashyap_18.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_1.jpg,../processed_dataset/Courtney Cox\Courtney Cox_57.jpg,1
+../processed_dataset/Marmik\Marmik_1.jpg,../processed_dataset/Marmik\Marmik_12.jpg,1
+../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_32.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_90.jpg,1
+../processed_dataset/Akshay Kumar\Akshay Kumar_0.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_44.jpg,1
+../processed_dataset/Billie Eilish\Billie Eilish_33.jpg,../processed_dataset/Billie Eilish\Billie Eilish_5.jpg,1
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_61.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_65.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_109.jpg,../processed_dataset/Brad Pitt\Brad Pitt_117.jpg,1
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_66.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_114.jpg,0
+../processed_dataset/Brad Pitt\Brad Pitt_29.jpg,../processed_dataset/Brad Pitt\Brad Pitt_94.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_24.jpg,../processed_dataset/Courtney Cox\Courtney Cox_76.jpg,1
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_73.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_77.jpg,0
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_0.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_24.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_28.jpg,../processed_dataset/Courtney Cox\Courtney Cox_4.jpg,1
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_0.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_53.jpg,1
+../processed_dataset/Andy Samberg\Andy Samberg_12.jpg,../processed_dataset/Andy Samberg\Andy Samberg_4.jpg,1
+../processed_dataset/Hugh Jackman\Hugh Jackman_3.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_74.jpg,1
+../processed_dataset/Hugh Jackman\Hugh Jackman_23.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_83.jpg,1
+../processed_dataset/Akshay Kumar\Akshay Kumar_11.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_38.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_14.jpg,../processed_dataset/Natalie Portman\Natalie Portman_20.jpg,1
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_19.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_34.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_24.jpg,../processed_dataset/Tom Cruise\Tom Cruise_9.jpg,1
+../processed_dataset/Kashyap\Kashyap_19.jpg,../processed_dataset/Kashyap\Kashyap_6.jpg,1
+../processed_dataset/Camila Cabello\Camila Cabello_27.jpg,../processed_dataset/Camila Cabello\Camila Cabello_4.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_21.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_23.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_37.jpg,../processed_dataset/Brad Pitt\Brad Pitt_88.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_27.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_73.jpg,1
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_28.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_46.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_3.jpg,../processed_dataset/Marmik\Marmik_3.jpg,0
+../processed_dataset/Alia Bhatt\Alia Bhatt_41.jpg,../processed_dataset/Jessica Alba\Jessica Alba_48.jpg,0
+../processed_dataset/Tom Cruise\Tom Cruise_51.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_34.jpg,0
+../processed_dataset/Zac Efron\Zac Efron_24.jpg,../processed_dataset/Zac Efron\Zac Efron_45.jpg,1
+../processed_dataset/Kashyap\Kashyap_24.jpg,../processed_dataset/Kashyap\Kashyap_28.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_31.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_6.jpg,1
+../processed_dataset/Charlize Theron\Charlize Theron_38.jpg,../processed_dataset/Charlize Theron\Charlize Theron_44.jpg,1
+../processed_dataset/Margot Robbie\Margot Robbie_2.jpg,../processed_dataset/Margot Robbie\Margot Robbie_44.jpg,1
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_69.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_74.jpg,1
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_57.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_26.jpg,0
+../processed_dataset/Akshay Kumar\Akshay Kumar_39.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_7.jpg,1
+../processed_dataset/Hugh Jackman\Hugh Jackman_30.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_47.jpg,1
+../processed_dataset/Akshay Kumar\Akshay Kumar_32.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_6.jpg,1
+../processed_dataset/Charlize Theron\Charlize Theron_63.jpg,../processed_dataset/Charlize Theron\Charlize Theron_71.jpg,1
+../processed_dataset/Margot Robbie\Margot Robbie_16.jpg,../processed_dataset/Margot Robbie\Margot Robbie_25.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_26.jpg,../processed_dataset/Courtney Cox\Courtney Cox_54.jpg,1
+../processed_dataset/Anushka Sharma\Anushka Sharma_13.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_38.jpg,1
+../processed_dataset/Charlize Theron\Charlize Theron_21.jpg,../processed_dataset/Charlize Theron\Charlize Theron_45.jpg,1
+../processed_dataset/Jessica Alba\Jessica Alba_26.jpg,../processed_dataset/Jessica Alba\Jessica Alba_83.jpg,1
+../processed_dataset/Marmik\Marmik_13.jpg,../processed_dataset/Marmik\Marmik_19.jpg,1
+../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_49.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_62.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_29.jpg,../processed_dataset/Natalie Portman\Natalie Portman_40.jpg,1
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_31.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_50.jpg,1
+../processed_dataset/Jessica Alba\Jessica Alba_74.jpg,../processed_dataset/Jessica Alba\Jessica Alba_83.jpg,1
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_35.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_45.jpg,1
+../processed_dataset/Anushka Sharma\Anushka Sharma_24.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_54.jpg,1
+../processed_dataset/Charlize Theron\Charlize Theron_18.jpg,../processed_dataset/Charlize Theron\Charlize Theron_37.jpg,1
+../processed_dataset/Hugh Jackman\Hugh Jackman_71.jpg,../processed_dataset/Zac Efron\Zac Efron_35.jpg,0
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_26.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_44.jpg,1
+../processed_dataset/Marmik\Marmik_13.jpg,../processed_dataset/Marmik\Marmik_2.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_53.jpg,../processed_dataset/Natalie Portman\Natalie Portman_56.jpg,0
+../processed_dataset/Margot Robbie\Margot Robbie_29.jpg,../processed_dataset/Margot Robbie\Margot Robbie_70.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_24.jpg,../processed_dataset/Natalie Portman\Natalie Portman_72.jpg,1
+../processed_dataset/Andy Samberg\Andy Samberg_25.jpg,../processed_dataset/Andy Samberg\Andy Samberg_56.jpg,1
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_48.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_56.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_21.jpg,../processed_dataset/Virat Kohli\Virat Kohli_30.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_4.jpg,../processed_dataset/Brad Pitt\Brad Pitt_88.jpg,1
+../processed_dataset/Claire Holt\Claire Holt_36.jpg,../processed_dataset/Claire Holt\Claire Holt_88.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_77.jpg,../processed_dataset/Natalie Portman\Natalie Portman_84.jpg,1
+../processed_dataset/Hugh Jackman\Hugh Jackman_48.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_85.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_33.jpg,../processed_dataset/Virat Kohli\Virat Kohli_9.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_44.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_57.jpg,1
+../processed_dataset/Andy Samberg\Andy Samberg_37.jpg,../processed_dataset/Andy Samberg\Andy Samberg_50.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_13.jpg,../processed_dataset/Tom Cruise\Tom Cruise_3.jpg,1
+../processed_dataset/Andy Samberg\Andy Samberg_17.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_24.jpg,0
+../processed_dataset/Priyanka Chopra\Priyanka Chopra_47.jpg,../processed_dataset/Priyanka Chopra\Priyanka Chopra_61.jpg,1
+../processed_dataset/Jessica Alba\Jessica Alba_37.jpg,../processed_dataset/Jessica Alba\Jessica Alba_39.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_29.jpg,../processed_dataset/Tom Cruise\Tom Cruise_48.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_50.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_66.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_57.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_60.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_4.jpg,../processed_dataset/Tom Cruise\Tom Cruise_7.jpg,1
+../processed_dataset/Hugh Jackman\Hugh Jackman_19.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_80.jpg,1
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_16.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_5.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_108.jpg,../processed_dataset/Brad Pitt\Brad Pitt_50.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_17.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_7.jpg,0
+../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_78.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_82.jpg,1
+../processed_dataset/Akshay Kumar\Akshay Kumar_29.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_7.jpg,1
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_83.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_87.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_21.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_72.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_38.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_52.jpg,1
+../processed_dataset/Marmik\Marmik_21.jpg,../processed_dataset/Marmik\Marmik_30.jpg,1
+../processed_dataset/Alia Bhatt\Alia Bhatt_47.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_52.jpg,1
+../processed_dataset/Billie Eilish\Billie Eilish_76.jpg,../processed_dataset/Billie Eilish\Billie Eilish_91.jpg,1
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_53.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_56.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_22.jpg,../processed_dataset/Virat Kohli\Virat Kohli_6.jpg,1
+../processed_dataset/Camila Cabello\Camila Cabello_29.jpg,../processed_dataset/Camila Cabello\Camila Cabello_72.jpg,1
+../processed_dataset/Alia Bhatt\Alia Bhatt_53.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_64.jpg,1
+../processed_dataset/Charlize Theron\Charlize Theron_76.jpg,../processed_dataset/Jessica Alba\Jessica Alba_35.jpg,0
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_56.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_70.jpg,1
+../processed_dataset/Claire Holt\Claire Holt_50.jpg,../processed_dataset/Claire Holt\Claire Holt_67.jpg,1
+../processed_dataset/Roger Federer\Roger Federer_14.jpg,../processed_dataset/Roger Federer\Roger Federer_33.jpg,1
+../processed_dataset/Alia Bhatt\Alia Bhatt_44.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_60.jpg,1
+../processed_dataset/Jessica Alba\Jessica Alba_103.jpg,../processed_dataset/Jessica Alba\Jessica Alba_96.jpg,1
+../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_29.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_97.jpg,1
+../processed_dataset/Hugh Jackman\Hugh Jackman_50.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_74.jpg,1
+../processed_dataset/Roger Federer\Roger Federer_24.jpg,../processed_dataset/Roger Federer\Roger Federer_39.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_26.jpg,../processed_dataset/Courtney Cox\Courtney Cox_76.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_47.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_64.jpg,1
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_26.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_58.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_55.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_90.jpg,1
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_27.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_42.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_33.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_50.jpg,1
+../processed_dataset/Anushka Sharma\Anushka Sharma_12.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_45.jpg,1
+../processed_dataset/Jessica Alba\Jessica Alba_43.jpg,../processed_dataset/Jessica Alba\Jessica Alba_66.jpg,1
+../processed_dataset/Margot Robbie\Margot Robbie_0.jpg,../processed_dataset/Charlize Theron\Charlize Theron_10.jpg,0
+../processed_dataset/Natalie Portman\Natalie Portman_103.jpg,../processed_dataset/Natalie Portman\Natalie Portman_41.jpg,1
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_20.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_4.jpg,1
+../processed_dataset/Alia Bhatt\Alia Bhatt_45.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_72.jpg,1
+../processed_dataset/Anushka Sharma\Anushka Sharma_53.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_59.jpg,1
+../processed_dataset/Claire Holt\Claire Holt_21.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_36.jpg,0
+../processed_dataset/Hugh Jackman\Hugh Jackman_57.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_86.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_39.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_49.jpg,0
+../processed_dataset/Marmik\Marmik_11.jpg,../processed_dataset/Marmik\Marmik_20.jpg,1
+../processed_dataset/Alia Bhatt\Alia Bhatt_4.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_78.jpg,1
+../processed_dataset/Akshay Kumar\Akshay Kumar_3.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_43.jpg,1
+../processed_dataset/Hugh Jackman\Hugh Jackman_31.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_82.jpg,1
+../processed_dataset/Roger Federer\Roger Federer_6.jpg,../processed_dataset/Roger Federer\Roger Federer_65.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_25.jpg,../processed_dataset/Virat Kohli\Virat Kohli_31.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_10.jpg,../processed_dataset/Claire Holt\Claire Holt_80.jpg,0
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_13.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_25.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_17.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_46.jpg,1
+../processed_dataset/Kashyap\Kashyap_10.jpg,../processed_dataset/Henry Cavill\Henry Cavill_18.jpg,0
+../processed_dataset/Priyanka Chopra\Priyanka Chopra_65.jpg,../processed_dataset/Priyanka Chopra\Priyanka Chopra_98.jpg,1
+../processed_dataset/Billie Eilish\Billie Eilish_19.jpg,../processed_dataset/Billie Eilish\Billie Eilish_91.jpg,1
+../processed_dataset/Kashyap\Kashyap_23.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_99.jpg,0
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_23.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_62.jpg,1
+../processed_dataset/Marmik\Marmik_19.jpg,../processed_dataset/Marmik\Marmik_26.jpg,1
+../processed_dataset/Camila Cabello\Camila Cabello_5.jpg,../processed_dataset/Camila Cabello\Camila Cabello_52.jpg,1
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_5.jpg,../processed_dataset/Marmik\Marmik_19.jpg,0
+../processed_dataset/Zac Efron\Zac Efron_88.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_25.jpg,0
+../processed_dataset/Hugh Jackman\Hugh Jackman_33.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_28.jpg,0
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_22.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_55.jpg,1
+../processed_dataset/Priyanka Chopra\Priyanka Chopra_26.jpg,../processed_dataset/Priyanka Chopra\Priyanka Chopra_53.jpg,1
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_19.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_35.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_12.jpg,../processed_dataset/Virat Kohli\Virat Kohli_17.jpg,1
+../processed_dataset/Roger Federer\Roger Federer_28.jpg,../processed_dataset/Roger Federer\Roger Federer_58.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_8.jpg,../processed_dataset/Brad Pitt\Brad Pitt_63.jpg,0
+../processed_dataset/Camila Cabello\Camila Cabello_1.jpg,../processed_dataset/Camila Cabello\Camila Cabello_76.jpg,1
+../processed_dataset/Akshay Kumar\Akshay Kumar_0.jpg,../processed_dataset/Brad Pitt\Brad Pitt_64.jpg,0
+../processed_dataset/Roger Federer\Roger Federer_19.jpg,../processed_dataset/Roger Federer\Roger Federer_35.jpg,1
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_28.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_88.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_32.jpg,../processed_dataset/Courtney Cox\Courtney Cox_73.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_41.jpg,../processed_dataset/Natalie Portman\Natalie Portman_83.jpg,1
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_21.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_52.jpg,1
+../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_10.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_112.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_16.jpg,../processed_dataset/Henry Cavill\Henry Cavill_75.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_43.jpg,../processed_dataset/Tom Cruise\Tom Cruise_51.jpg,1
+../processed_dataset/Zac Efron\Zac Efron_37.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_25.jpg,0
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_48.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_50.jpg,1
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_11.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_32.jpg,1
+../processed_dataset/Billie Eilish\Billie Eilish_11.jpg,../processed_dataset/Billie Eilish\Billie Eilish_56.jpg,1
+../processed_dataset/Kashyap\Kashyap_12.jpg,../processed_dataset/Kashyap\Kashyap_16.jpg,1
+../processed_dataset/Charlize Theron\Charlize Theron_54.jpg,../processed_dataset/Charlize Theron\Charlize Theron_7.jpg,1
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_28.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_39.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_39.jpg,../processed_dataset/Brad Pitt\Brad Pitt_49.jpg,1
+../processed_dataset/Marmik\Marmik_11.jpg,../processed_dataset/Marmik\Marmik_4.jpg,1
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_39.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_71.jpg,1
+../processed_dataset/Andy Samberg\Andy Samberg_2.jpg,../processed_dataset/Andy Samberg\Andy Samberg_39.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_10.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_48.jpg,0
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_38.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_42.jpg,1
+../processed_dataset/Claire Holt\Claire Holt_70.jpg,../processed_dataset/Claire Holt\Claire Holt_94.jpg,1
+../processed_dataset/Camila Cabello\Camila Cabello_28.jpg,../processed_dataset/Camila Cabello\Camila Cabello_42.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_35.jpg,../processed_dataset/Henry Cavill\Henry Cavill_81.jpg,1
+../processed_dataset/Jessica Alba\Jessica Alba_2.jpg,../processed_dataset/Jessica Alba\Jessica Alba_74.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_29.jpg,../processed_dataset/Tom Cruise\Tom Cruise_55.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_30.jpg,../processed_dataset/Zac Efron\Zac Efron_15.jpg,0
+../processed_dataset/Claire Holt\Claire Holt_51.jpg,../processed_dataset/Claire Holt\Claire Holt_82.jpg,1
+../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_1.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_88.jpg,1
+../processed_dataset/Kashyap\Kashyap_19.jpg,../processed_dataset/Kashyap\Kashyap_26.jpg,1
+../processed_dataset/Claire Holt\Claire Holt_75.jpg,../processed_dataset/Claire Holt\Claire Holt_78.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_21.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_7.jpg,1
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_31.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_40.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_21.jpg,../processed_dataset/Andy Samberg\Andy Samberg_43.jpg,0
+../processed_dataset/Billie Eilish\Billie Eilish_4.jpg,../processed_dataset/Billie Eilish\Billie Eilish_83.jpg,1
+../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_0.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_95.jpg,1
+../processed_dataset/Claire Holt\Claire Holt_39.jpg,../processed_dataset/Claire Holt\Claire Holt_81.jpg,1
+../processed_dataset/Claire Holt\Claire Holt_48.jpg,../processed_dataset/Claire Holt\Claire Holt_78.jpg,1
+../processed_dataset/Akshay Kumar\Akshay Kumar_1.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_40.jpg,1
+../processed_dataset/Margot Robbie\Margot Robbie_54.jpg,../processed_dataset/Margot Robbie\Margot Robbie_58.jpg,1
+../processed_dataset/Roger Federer\Roger Federer_30.jpg,../processed_dataset/Roger Federer\Roger Federer_76.jpg,1
+../processed_dataset/Camila Cabello\Camila Cabello_27.jpg,../processed_dataset/Camila Cabello\Camila Cabello_80.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_65.jpg,../processed_dataset/Henry Cavill\Henry Cavill_88.jpg,1
+../processed_dataset/Akshay Kumar\Akshay Kumar_28.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_9.jpg,1
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_100.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_49.jpg,1
+../processed_dataset/Roger Federer\Roger Federer_10.jpg,../processed_dataset/Roger Federer\Roger Federer_29.jpg,1
+../processed_dataset/Jessica Alba\Jessica Alba_59.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_24.jpg,0
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_41.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_47.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_28.jpg,../processed_dataset/Henry Cavill\Henry Cavill_86.jpg,1
+../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_18.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_41.jpg,1
+../processed_dataset/Zac Efron\Zac Efron_55.jpg,../processed_dataset/Zac Efron\Zac Efron_60.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_26.jpg,../processed_dataset/Natalie Portman\Natalie Portman_70.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_13.jpg,../processed_dataset/Virat Kohli\Virat Kohli_3.jpg,1
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_57.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_8.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_32.jpg,../processed_dataset/Zac Efron\Zac Efron_49.jpg,0
+../processed_dataset/Zac Efron\Zac Efron_17.jpg,../processed_dataset/Zac Efron\Zac Efron_60.jpg,1
+../processed_dataset/Andy Samberg\Andy Samberg_48.jpg,../processed_dataset/Andy Samberg\Andy Samberg_72.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_34.jpg,../processed_dataset/Virat Kohli\Virat Kohli_9.jpg,1
+../processed_dataset/Margot Robbie\Margot Robbie_14.jpg,../processed_dataset/Margot Robbie\Margot Robbie_27.jpg,1
+../processed_dataset/Zac Efron\Zac Efron_79.jpg,../processed_dataset/Zac Efron\Zac Efron_9.jpg,1
+../processed_dataset/Ellen Degeneres\Ellen Degeneres_2.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_55.jpg,1
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_25.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_47.jpg,1
+../processed_dataset/Anushka Sharma\Anushka Sharma_12.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_39.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_46.jpg,../processed_dataset/Virat Kohli\Virat Kohli_6.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_16.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_59.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_3.jpg,../processed_dataset/Ellen Degeneres\Ellen Degeneres_55.jpg,0
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_19.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_44.jpg,0
+../processed_dataset/Hugh Jackman\Hugh Jackman_100.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_27.jpg,1
+../processed_dataset/Claire Holt\Claire Holt_44.jpg,../processed_dataset/Claire Holt\Claire Holt_68.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_10.jpg,../processed_dataset/Henry Cavill\Henry Cavill_60.jpg,1
+../processed_dataset/Kashyap\Kashyap_13.jpg,../processed_dataset/Kashyap\Kashyap_18.jpg,1
+../processed_dataset/Claire Holt\Claire Holt_43.jpg,../processed_dataset/Claire Holt\Claire Holt_48.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_38.jpg,../processed_dataset/Courtney Cox\Courtney Cox_41.jpg,1
+../processed_dataset/Alia Bhatt\Alia Bhatt_10.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_11.jpg,1
+../processed_dataset/Tom Cruise\Tom Cruise_14.jpg,../processed_dataset/Tom Cruise\Tom Cruise_42.jpg,1
+../processed_dataset/Brad Pitt\Brad Pitt_17.jpg,../processed_dataset/Brad Pitt\Brad Pitt_90.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_41.jpg,../processed_dataset/Henry Cavill\Henry Cavill_73.jpg,0
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_22.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_29.jpg,1
+../processed_dataset/Hugh Jackman\Hugh Jackman_106.jpg,../processed_dataset/Hugh Jackman\Hugh Jackman_11.jpg,1
+../processed_dataset/Billie Eilish\Billie Eilish_34.jpg,../processed_dataset/Billie Eilish\Billie Eilish_74.jpg,1
+../processed_dataset/Zac Efron\Zac Efron_3.jpg,../processed_dataset/Zac Efron\Zac Efron_41.jpg,1
+../processed_dataset/Jessica Alba\Jessica Alba_57.jpg,../processed_dataset/Jessica Alba\Jessica Alba_83.jpg,1
+../processed_dataset/Hrithik Roshan\Hrithik Roshan_15.jpg,../processed_dataset/Hrithik Roshan\Hrithik Roshan_45.jpg,1
+../processed_dataset/Roger Federer\Roger Federer_52.jpg,../processed_dataset/Roger Federer\Roger Federer_67.jpg,1
+../processed_dataset/Virat Kohli\Virat Kohli_38.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_35.jpg,0
+../processed_dataset/Courtney Cox\Courtney Cox_15.jpg,../processed_dataset/Courtney Cox\Courtney Cox_42.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_43.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_79.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_22.jpg,../processed_dataset/Dwayne Johnson\Dwayne Johnson_54.jpg,1
+../processed_dataset/Andy Samberg\Andy Samberg_6.jpg,../processed_dataset/Andy Samberg\Andy Samberg_78.jpg,1
+../processed_dataset/Zac Efron\Zac Efron_51.jpg,../processed_dataset/Zac Efron\Zac Efron_59.jpg,1
+../processed_dataset/Charlize Theron\Charlize Theron_40.jpg,../processed_dataset/Charlize Theron\Charlize Theron_74.jpg,1
+../processed_dataset/Kashyap\Kashyap_14.jpg,../processed_dataset/Kashyap\Kashyap_26.jpg,1
+../processed_dataset/Zac Efron\Zac Efron_17.jpg,../processed_dataset/Zac Efron\Zac Efron_9.jpg,1
+../processed_dataset/Billie Eilish\Billie Eilish_37.jpg,../processed_dataset/Billie Eilish\Billie Eilish_60.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_28.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_71.jpg,1
+../processed_dataset/Zac Efron\Zac Efron_55.jpg,../processed_dataset/Zac Efron\Zac Efron_78.jpg,1
+../processed_dataset/Marmik\Marmik_0.jpg,../processed_dataset/Marmik\Marmik_23.jpg,1
+../processed_dataset/Lisa Kudrow\Lisa Kudrow_28.jpg,../processed_dataset/Lisa Kudrow\Lisa Kudrow_6.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_42.jpg,../processed_dataset/Henry Cavill\Henry Cavill_67.jpg,1
+../processed_dataset/Marmik\Marmik_18.jpg,../processed_dataset/Marmik\Marmik_21.jpg,1
+../processed_dataset/Billie Eilish\Billie Eilish_34.jpg,../processed_dataset/Billie Eilish\Billie Eilish_85.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_69.jpg,../processed_dataset/Courtney Cox\Courtney Cox_75.jpg,1
+../processed_dataset/Alexandra Daddario\Alexandra Daddario_22.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_76.jpg,1
+../processed_dataset/Natalie Portman\Natalie Portman_11.jpg,../processed_dataset/Natalie Portman\Natalie Portman_2.jpg,1
+../processed_dataset/Courtney Cox\Courtney Cox_74.jpg,../processed_dataset/Akshay Kumar\Akshay Kumar_46.jpg,0
+../processed_dataset/Charlize Theron\Charlize Theron_22.jpg,../processed_dataset/Charlize Theron\Charlize Theron_5.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_65.jpg,../processed_dataset/Henry Cavill\Henry Cavill_94.jpg,1
+../processed_dataset/Dwayne Johnson\Dwayne Johnson_16.jpg,../processed_dataset/Jessica Alba\Jessica Alba_92.jpg,0
+../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_72.jpg,../processed_dataset/Vijay Deverakonda\Vijay Deverakonda_94.jpg,1
+../processed_dataset/Kashyap\Kashyap_8.jpg,../processed_dataset/Alexandra Daddario\Alexandra Daddario_22.jpg,0
+../processed_dataset/Priyanka Chopra\Priyanka Chopra_5.jpg,../processed_dataset/Priyanka Chopra\Priyanka Chopra_89.jpg,1
+../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_12.jpg,../processed_dataset/Amitabh Bachchan\Amitabh Bachchan_7.jpg,1
+../processed_dataset/Kashyap\Kashyap_15.jpg,../processed_dataset/Kashyap\Kashyap_29.jpg,1
+../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_17.jpg,../processed_dataset/Elizabeth Olsen\Elizabeth Olsen_53.jpg,1
+../processed_dataset/Anushka Sharma\Anushka Sharma_39.jpg,../processed_dataset/Anushka Sharma\Anushka Sharma_67.jpg,1
+../processed_dataset/Camila Cabello\Camila Cabello_11.jpg,../processed_dataset/Henry Cavill\Henry Cavill_19.jpg,0
+../processed_dataset/Jessica Alba\Jessica Alba_4.jpg,../processed_dataset/Jessica Alba\Jessica Alba_93.jpg,1
+../processed_dataset/Jessica Alba\Jessica Alba_32.jpg,../processed_dataset/Jessica Alba\Jessica Alba_83.jpg,1
+../processed_dataset/Alia Bhatt\Alia Bhatt_28.jpg,../processed_dataset/Alia Bhatt\Alia Bhatt_33.jpg,1
+../processed_dataset/Robert Downey Jr\Robert Downey Jr_62.jpg,../processed_dataset/Robert Downey Jr\Robert Downey Jr_95.jpg,1
+../processed_dataset/Kashyap\Kashyap_14.jpg,../processed_dataset/Kashyap\Kashyap_5.jpg,1
+../processed_dataset/Henry Cavill\Henry Cavill_55.jpg,../processed_dataset/Henry Cavill\Henry Cavill_60.jpg,1

@@ -1,0 +1,10 @@
+# Face recognition project data and model folders
+/processed_dataset/
+/Testing_images/
+/initail_dataset/
+/lfw_funneled/
+/personnes images/
+/Original Images/
+/lfw_processed_dataset/
+/saved_models/
+/final_datasets/
